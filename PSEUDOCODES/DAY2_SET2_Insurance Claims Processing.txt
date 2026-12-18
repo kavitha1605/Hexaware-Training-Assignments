@@ -1,0 +1,33 @@
+INSERT(root, claimID)
+    If root is NULL
+        Create new node
+    If claimID < root.data
+        Insert into left subtree
+    Else if claimID > root.data
+        Insert into right subtree
+    Return root
+
+SEARCH(root, claimID)
+    If root is NULL
+        Return false
+    If claimID equals root.data
+        Return true
+    If claimID < root.data
+        Search left subtree
+    Else
+        Search right subtree
+
+INORDER(root)
+    Visit left
+    Print root
+    Visit right
+
+PREORDER(root)
+    Print root
+    Visit left
+    Visit right
+
+POSTORDER(root)
+    Visit left
+    Visit right
+    Print root
